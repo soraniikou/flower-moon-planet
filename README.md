@@ -1,10 +1,3 @@
-Inspiration & Sound
-This app was inspired by the world of Kenshi Yonezu.
-You can listen to the concept a cappella vocal here:
-🎧 Listen to the A cappella on 
-https://stand.fm/episodes/69e5c191a1cca69f435827c4
-(Unofficial Cover）
-
 Tonight is the Flower Moon — May's full moon, 
 named for the blossoms that bloom under its light.
 
@@ -59,7 +52,7 @@ maybe that is enough.
 
 | 1. ホーム画面 | 2. メニュー画面 | 3. 詳細画面 |
 | :---: | :---: | :---: |
-| ![Screenshot 1](スクリーンショット%202026-05-02%20193122.png) | ![Screenshot 2](スクリーンショット%202026-05-02%20194548.png) | ![Screenshot 3](スクリーンショット%202026-05-02%20200840.png) |
+| ![Screenshot 1](スクリーンショット%202026-05-02%20193122.png) | ![Screenshot 2](スクリーンショット%202026-05-02%20194548.png) | 
 
 
 
