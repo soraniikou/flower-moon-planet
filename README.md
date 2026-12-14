@@ -17,8 +17,12 @@ I went to work. My day was no different from
 any other day. I saved a little electricity, 
 a little water — but nothing more.
 
-The only thing I can really do to heal myself 
-is listen to music, and sing.
+入力した言葉は画面の演出にだけ使い、このアプリが保存・送信することはありません。
+※表示のためにGoogle Fontsとunpkgを利用しており、IPアドレスなどの接続情報は各サービスに送られます。
+
+
+Your words are used only on this screen. This app does not save or send them.
+*This page loads resources from Google Fonts and unpkg, which receive connection data such as your IP address.
 
 So I made this small app — not to change the 
 world, but to soften the way I meet my own 
