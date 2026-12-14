@@ -188,6 +188,18 @@
     letter-spacing: 0.4em;
   }
 
+  #send-btn {
+    color: #b5d46a;
+    border-color: #b5d46a;
+    background: rgba(181, 212, 106, 0.12);
+  }
+
+  #send-btn:hover, #send-btn:active {
+    color: #c4e07a;
+    border-color: #c4e07a;
+    background: rgba(181, 212, 106, 0.22);
+  }
+
   /* ============ Scene 4: Someone ============ */
   #scene-think {
     justify-content: center;
@@ -613,7 +625,7 @@ function isDesktopViewport() {
 }
 
 function getThinkEarthScale() {
-  return isDesktopViewport() ? 0.9 : 1;
+  return isDesktopViewport() ? 0.72 : 1;
 }
 
 function applyEarthDisplayScale(scale) {
