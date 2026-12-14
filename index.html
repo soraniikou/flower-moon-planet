@@ -625,7 +625,7 @@ function isDesktopViewport() {
 }
 
 function getThinkEarthScale() {
-  return isDesktopViewport() ? 0.72 : 1;
+  return isDesktopViewport() ? 0.72 : 0.8;
 }
 
 function applyEarthDisplayScale(scale) {
@@ -673,6 +673,7 @@ const SHOOTING_STAR_COLORS_FINAL = [
 ];
 
 function pickShootingStarColor() {
+  if (currentScene === 'think') return 0xe2c56a;
   if (currentScene !== 'future') return SHOOTING_STAR_COLOR_DEFAULT;
   return SHOOTING_STAR_COLORS_FINAL[
     Math.floor(Math.random() * SHOOTING_STAR_COLORS_FINAL.length)
