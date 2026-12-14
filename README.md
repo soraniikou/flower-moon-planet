@@ -1,4 +1,4 @@
-Tonight is the Flower Moon — May's full moon, 
+May 2nd in2026 is the Flower Moon — May's full moon, 
 named for the blossoms that bloom under its light.
 
 I built this small app to mark the day.
