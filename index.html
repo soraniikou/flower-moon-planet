@@ -652,6 +652,20 @@ function getIdealCameraZ(scene) {
 }
 
 const SHOOTING_STAR_INTERVAL = 14;
+const SHOOTING_STAR_COLOR_DEFAULT = 0xd8dce8;
+const SHOOTING_STAR_COLORS_FINAL = [
+  SHOOTING_STAR_COLOR_DEFAULT,
+  0xf3c6d4,
+  0xe2c56a,
+  0xf3e8a8
+];
+
+function pickShootingStarColor() {
+  if (currentScene !== 'future') return SHOOTING_STAR_COLOR_DEFAULT;
+  return SHOOTING_STAR_COLORS_FINAL[
+    Math.floor(Math.random() * SHOOTING_STAR_COLORS_FINAL.length)
+  ];
+}
 
 function createShootingStarTexture() {
   if (shootingStarTexture) return shootingStarTexture;
@@ -719,7 +733,7 @@ function spawnShootingStar() {
   const geo = new THREE.PlaneGeometry(trailLen, 0.55);
   const mat = new THREE.MeshBasicMaterial({
     map: createShootingStarTexture(),
-    color: 0xd8dce8,
+    color: pickShootingStarColor(),
     transparent: true,
     opacity: 0,
     blending: THREE.AdditiveBlending,
